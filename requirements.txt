@@ -1,0 +1,11 @@
+ultralytics>=8.0.0
+torch
+opencv-python
+Pillow
+streamlit
+ultralytics
+torch
+torchvision
+opencv-python
+Pillow
+numpy
